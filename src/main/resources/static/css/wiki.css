@@ -1,0 +1,139 @@
+/* Donghan Shi | Student ID: S1580675 */
+:root {
+    color-scheme: light;
+    --ink: #202f2b;
+    --forest: #214f44;
+    --rule: #cbd1c7;
+    --paper: #fffef9;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    color: var(--ink);
+    background: #efefe6;
+    font: 1rem/1.5 "Source Sans 3", "Segoe UI", Arial, sans-serif;
+}
+
+.page {
+    min-height: 100vh;
+    min-height: 100svh;
+    display: grid;
+    place-items: center;
+    padding: 1.5rem 1rem;
+}
+
+.panel {
+    width: min(100%, 30rem);
+    padding: clamp(1.5rem, 6vw, 3rem);
+    border: 1px solid var(--rule);
+    border-top: 4px solid var(--forest);
+    border-radius: 3px;
+    background: var(--paper);
+    box-shadow: 0 8px 30px rgb(32 47 43 / 6%);
+}
+
+.masthead {
+    display: flex;
+    align-items: center;
+    gap: .65rem;
+    padding-bottom: 1.2rem;
+    margin-bottom: 1.75rem;
+    border-bottom: 1px solid var(--rule);
+    color: var(--forest);
+    font: 600 1.6rem/1 "Spectral", Georgia, serif;
+}
+
+/* Two facing pages form the mark beside the wiki name. */
+.book {
+    display: inline-flex;
+    align-items: flex-end;
+    height: 1.2rem;
+}
+
+.book::before,
+.book::after {
+    content: "";
+    width: .65rem;
+    height: .95rem;
+    border: 2px solid currentColor;
+}
+
+.book::before {
+    border-radius: 1px 4px 0 0;
+    transform: skewY(12deg);
+}
+
+.book::after {
+    border-radius: 4px 1px 0 0;
+    transform: skewY(-12deg);
+}
+
+h1 {
+    margin: 0;
+    font: 500 clamp(1.9rem, 5vw, 2.55rem)/1.12 "Spectral", Georgia, serif;
+    letter-spacing: -.035em;
+    overflow-wrap: anywhere;
+}
+
+form {
+    display: grid;
+    gap: 1.15rem;
+    margin-top: 1.75rem;
+}
+
+.field {
+    display: grid;
+    gap: .35rem;
+}
+
+label {
+    font-weight: 600;
+}
+
+input {
+    width: 100%;
+    padding: .62rem .75rem;
+    border: 1px solid #828c81;
+    border-radius: 3px;
+    background: #fff;
+    color: var(--ink);
+    font: inherit;
+}
+
+.action {
+    display: block;
+    width: 100%;
+    margin-top: .4rem;
+    padding: .72rem 1rem;
+    border: 1px solid var(--forest);
+    border-radius: 3px;
+    background: var(--forest);
+    color: #fff;
+    text-align: center;
+    text-decoration: none;
+    font: inherit;
+    font-weight: 650;
+    cursor: pointer;
+}
+
+.action:hover {
+    background: #173b32;
+}
+
+input:focus-visible,
+.action:focus-visible {
+    outline: 3px solid #286baa;
+    outline-offset: 3px;
+}
+
+.message {
+    margin: 1rem 0 1.75rem;
+}
+
+.error {
+    color: #883725;
+}

@@ -1,0 +1,24 @@
+<!--/* Donghan Shi | Student ID: S1580675 */-->
+<!doctype html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Login unsuccessful | Wiki</title>
+    <link rel="stylesheet" href="/css/wiki.css" th:href="@{/css/wiki.css}">
+</head>
+<body>
+<main class="page">
+    <article class="panel" aria-labelledby="page-title">
+        <header class="masthead">
+            <span class="book" aria-hidden="true"></span>
+            <span>Wiki</span>
+        </header>
+
+        <h1 id="page-title">Login unsuccessful</h1>
+        <p class="message error" th:text="${errorMessage}">The username or password is incorrect.</p>
+        <a class="action" href="/login" th:href="@{/login}">Try again</a>
+    </article>
+</main>
+</body>
+</html>

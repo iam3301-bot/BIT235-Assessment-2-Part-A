@@ -1,0 +1,25 @@
+<!--/* Donghan Shi | Student ID: S1580675 */-->
+<!doctype html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Welcome | Wiki</title>
+    <link rel="stylesheet" href="/css/wiki.css" th:href="@{/css/wiki.css}">
+</head>
+<body>
+<main class="page">
+    <article class="panel" aria-labelledby="page-title">
+        <header class="masthead">
+            <span class="book" aria-hidden="true"></span>
+            <span>Wiki</span>
+        </header>
+
+        <!-- Thymeleaf inserts the authenticated username as escaped text. -->
+        <h1 id="page-title" th:text="|Welcome, ${username}!|">Welcome!</h1>
+        <p class="message">Your administrator login was successful.</p>
+        <a class="action" href="/login" th:href="@{/login}">Return to login</a>
+    </article>
+</main>
+</body>
+</html>
